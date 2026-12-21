@@ -44,7 +44,7 @@
     "dependencies": {
         "@finos/perspective-viewer": "^0.4.8",
         "core-js": "^3.6.4",
-        "papaparse": "5.2.0",
+        "papaparse": "5.7.1",
         "superscript-number": "^1.0.0"
     },
     "devDependencies": {
